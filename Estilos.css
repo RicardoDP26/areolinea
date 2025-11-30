@@ -1,0 +1,457 @@
+/*VARIABLES Y ESTILOS GENERALES*/
+:root {
+  --color-primario: #2f6de0;
+  --color-secundario: #14a44d;
+  --color-gris: #f2f3f5;
+  --color-borde: #ddd;
+  --color-texto: #555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+/*HEADER / ENCABEZADO*/
+.encabezado {
+  border: 1px solid black;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.btnmanu {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.chek,
+.idio {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/*SECCIÓN BUSCADOR DE VUELOS*/
+.encuw {
+  background-color: var(--color-primario);
+  padding: 40px 0;
+  color: white;
+}
+
+.info {
+  background-color: white;
+  text-align: center;
+  border-radius: 10px;
+  width: 50%;
+  margin: 0 auto;
+  padding: 20px;
+  color: black;
+}
+
+.bt {
+  border: none;
+  color: white;
+  background-color: var(--color-primario);
+  border-radius: 10px;
+  height: 40px;
+  width: 100px;
+  margin: 5px;
+}
+
+.inn {
+  margin: 20px 0;
+}
+
+.ñ {
+  border: 1px solid gray;
+  height: 48px;
+  border-radius: 10px;
+  padding: 0 10px;
+  width: 45%;
+  margin: 5px;
+}
+
+.bus {
+  background-color: var(--color-secundario);
+  color: white;
+  height: 45px;
+  width: 90%;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.for {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-check {
+  display: flex;
+  justify-content: center;
+}
+
+.filtro-opcion3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.filtro-opcion3 input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.filtro-opcion3 p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/*OFERTAS DESTACADAS*/
+.ofer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.oferta {
+  display: flex;
+  justify-content: center;
+}
+
+.ofertas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 80%;
+}
+
+.ho {
+  background-color: rgba(128, 128, 128, 0.4);
+  height: 100px;
+  border-radius: 10px;
+}
+
+/*CONTENEDOR PRINCIPAL DE RESULTADOS*/
+.app-contenedor {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/*ENCABEZADO INTERNO*/
+.app-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.ruta-texto {
+  font-weight: bold;
+}
+
+/*GRID PRINCIPAL*/
+.busqueda-principal {
+  display: flex;
+  gap: 30px;
+}
+
+/*PANEL DE FILTROS*/
+.panel-filtros {
+  flex: 0 0 250px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.panel-titulo {
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+.filtro-bloque {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.filtro-opcion {
+  margin-bottom: 7px;
+  font-size: 0.9em;
+}
+
+/*LISTA DE VUELOS*/
+.lista-vuelos {
+  flex-grow: 1;
+}
+
+.tarjeta-vuelo {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  transition: 0.2s;
+}
+
+.tarjeta-vuelo:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.vuelo-hora {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.boton-primario {
+  background-color: #2f6de0;
+  border: none;
+  height: 40px;
+  width: 100px;
+  color: white;
+  border-radius: 5px;
+}
+
+/*TARIFAS*/
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.box>div {
+  border: 1px solid #ccc;
+  width: 280px;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.btn0 {
+  padding: 12px;
+  background-color: var(--color-primario);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  width: 90%;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/*ASIENTOS Y EXTRAS*/
+.lulo {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.mk {
+  display: flex;
+  gap: 30px;
+}
+
+.form0 {
+  background: var(--color-gris);
+  flex: 2;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.codi {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  flex: 1;
+  border-radius: 10px;
+}
+
+.btn-paga {
+  width: 100%;
+  padding: 12px;
+  background: var(--color-secundario);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.filtro-opcion2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.filtro-check {
+  height: 50px;
+  width: 20px;
+}
+
+/*DATOS DEL PASAJERO Y PAGO*/
+.vv {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+}
+
+.form {
+  flex: 2;
+  background: var(--color-gris);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.pxx {
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.siuu {
+  flex: 1;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.btn-reservar {
+  width: 100%;
+  padding: 12px;
+  background: var(--color-secundario);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-datoss {
+  padding: 20px;
+}
+
+.form0-datoss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.dates {
+  padding: 20px;
+}
+
+.dispo {
+  position: relative;
+  top: 10px;
+}
+
+.diss {
+  background-color: var(--color-secundario);
+  height: 20px;
+  width: 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+.ocup {
+  background-color: orange;
+  height: 20px;
+  width: 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+.pupi {
+  background-color: var(--color-primario);
+  height: 20px;
+  width: 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+/*RESPONSIVE*/
+@media (max-width: 768px) {
+
+  /* Header */
+  .encabezado {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 10px;
+  }
+
+  /* Buscador principal */
+  .info {
+    width: 90%;
+  }
+
+  .ñ {
+    width: 100%;
+  }
+
+  .inn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Grid de ofertas */
+  .ofertas {
+    width: 95%;
+  }
+
+  /* Página de resultados */
+  .busqueda-principal {
+    flex-direction: column;
+  }
+
+  .panel-filtros {
+    width: 100%;
+  }
+
+  /* Tarjetas de tarifa */
+  .box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Asientos */
+  .mk {
+    flex-direction: column;
+  }
+
+  /* Datos finales */
+  .content {
+    flex-direction: column;
+  }
+}

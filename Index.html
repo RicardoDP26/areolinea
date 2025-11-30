@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aereolinea</title>
+    <link rel="stylesheet" href="../CSS/Estilos.css">
+</head>
+
+<body>
+    <header class="encabezado">
+        <button class="btnmanu" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu"
+            aria-controls="offcanvasMenu">
+            ☰ mis viajes
+        </button>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+            <div class="offcanvas-header">
+                <h5 id="offcanvasMenuLabel">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-decoration-none">Compra boletos</a></li>
+                    <li><a href="#" class="text-decoration-none">Compra</a></li>
+                    <li><a href="#" class="text-decoration-none">Compraaaa </a></li>
+                </ul>
+            </div>
+        </div>
+
+        <svg xmlns="http://www.w3.org/2000/svg" width="46" height="60" fill="currentColor" class="bi-airplane"
+            viewBox="0 0 16 16">
+            <path
+            d="M6.428 1.151C6.708.591 7.213 0 8 0s1.292.592 1.572 1.151C9.861 1.73 10 2.431 10 3v3.691l5.17 2.585a1.5 1.5 0 0 1 .83 1.342V12a.5.5 0 0 1-.582.493l-5.507-.918-.375 2.253 1.318 1.318A.5.5 0 0 1 10.5 16h-5a.5.5 0 0 1-.354-.854l1.319-1.318-.376-2.253-5.507.918A.5.5 0 0 1 0 12v-1.382a1.5 1.5 0 0 1 .83-1.342L6 6.691V3c0-.568.14-1.271.428-1.849m.894.448C7.111 2.02 7 2.569 7 3v4a.5.5 0 0 1-.276.447l-5.448 2.724a.5.5 0 0 0-.276.447v.792l5.418-.903a.5.5 0 0 1 .575.41l.5 3a.5.5 0 0 1-.14.437L6.708 15h2.586l-.647-.646a.5.5 0 0 1-.14-.436l.5-3a.5.5 0 0 1 .576-.411L15 11.41v-.792a.5.5 0 0 0-.276-.447L9.276 7.447A.5.5 0 0 1 9 7V3c0-.432-.11-.979-.322-1.401C8.458 1.159 8.213 1 8 1s-.458.158-.678.599" />
+        </svg>
+
+
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+            </div>
+        </nav>
+
+        <p class="chek">Check-in</p>
+        <p class="idio">Idioma/Moneda</p>
+    </header>
+
+    <section class="encuw">
+
+        <div class="info">
+            <h1>Encuentra tu proxio vuelo</h1>
+            <button class="bt">Vuelo</button>
+            <button class="bt">Hoteles</button>
+            <button class="bt">Check-in</button>
+
+            <div class="for">
+            <div class="form-check">
+                <label class="filtro-opcion3"><input type="checkbox" class="filtro-check"> <p>Ida y vuelta</p></label>
+            </div>
+            <div class="form-check">
+                <label class="filtro-opcion3"><input type="checkbox" class="filtro-check"> <p>Solo ida</p></label>
+            </div>
+            <div class="form-check">
+                <label class="filtro-opcion3"><input type="checkbox" class="filtro-check"> <p>Multiples destinos</p></label>
+            </div>
+            </div>
+
+            <div class="divic">
+                <div class="inn">
+                    <input class="ñ" type="text" placeholder="Origen (Desde donde)">
+                    <input class="ñ" type="text" placeholder="Destino (A donde)">
+                </div>
+                <div class="inn">
+                    <input class="ñ" type="text" placeholder="Fechas (Datepicker)">
+                    <input class="ñ" type="text" placeholder="Pasajero (Contador)">
+                </div>
+                <button class="bus">Buscar Vuelos</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="ofer">
+        <h2>Ofertas destacadas</h2>
+    </section>
+    <br>
+    <br>
+    <div class="oferta">
+        <section class="ofertas">
+            <div class="ho">Oferta #1</div>
+            <div class="ho">Oferta #2</div>
+            <div class="ho">Oferta #3</div>
+        </section>
+    </div>
+
+    <br>
+
+    <div class="app-contenedor">
+
+        <header class="app-encabezado">
+            <p class="ruta-texto">BOG - MAD | 15 Nov | 1 Pax</p>
+            <p class="app-logo">Logotipo</p>
+        </header>
+
+        <div class="busqueda-principal">
+
+            <aside class="panel-filtros">
+                <h3 class="panel-titulo">Filtros de Vuelo</h3>
+
+                <div class="filtro-bloque">
+                    <p class="filtro-titulo">Escalas</p>
+                    <label class="filtro-opcion"><input type="checkbox" class="filtro-check"> Directo</label>
+                    <label class="filtro-opcion"><input type="checkbox" class="filtro-check"> 1 parada</label>
+                    <label class="filtro-opcion"><input type="checkbox" class="filtro-check"> 2+ paradas</label>
+                </div>
+
+                <div class="filtro-bloque">
+                    <p class="filtro-titulo">Rango de precio</p>
+                    <div class="rango-valores">
+                        <span class="rango-minimo">$100</span>
+                        <span class="rango-maximo">$1000</span>
+                    </div>
+                    <input type="range" min="100" max="1000" value="500" class="filtro-slider">
+                </div>
+
+                <div class="filtro-bloque">
+                    <p class="filtro-titulo">Aerolíneas</p>
+                    <label class="filtro-opcion"><input type="checkbox" class="filtro-check"> Aerolínea A</label>
+                    <label class="filtro-opcion"><input type="checkbox" class="filtro-check"> Aerolínea B</label>
+                </div>
+
+                <div class="filtro-bloque">
+                    <p class="filtro-titulo">Horarios</p>
+                    <div class="rango-valores">
+                        <span class="rango-minimo">00:00</span>
+                        <span class="rango-maximo">23:59</span>
+                    </div>
+                    <input type="range" min="0" max="24" value="12" class="filtro-slider">
+                </div>
+            </aside>
+
+            <section class="lista-vuelos">
+
+                <div class="tarjeta-vuelo">
+                    <div class="vuelo-detalles">
+                        <p class="vuelo-hora">08:00 - 14:00</p>
+                        <p class="vuelo-duracion">Duración: 6h</p>
+                        <p class="vuelo-tipo">Directo</p>
+                    </div>
+                    <div class="vuelo-accion">
+                        <p class="vuelo-precio">$350</p>
+                        <button class="boton-primario">Seleccionar</button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-vuelo">
+                    <div class="vuelo-detalles">
+                        <p class="vuelo-hora">10:00 - 18:00</p>
+                        <p class="vuelo-duracion">Duración: 8h</p>
+                        <p class="vuelo-tipo">1 parada en MIA</p>
+                    </div>
+                    <div class="vuelo-accion">
+                        <p class="vuelo-precio">$420</p>
+                        <button class="boton-primario">Seleccionar</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        <br>
+
+        <h1>Selecciona tu tarifa</h1>
+
+        <div class="box">
+            <div class="box1">
+                <h3>Basic</h3>
+                <p>$350</p>
+                <small> ° Maleta de Mano</small><br>
+                <small> x Equipaje en Bodega</small><br>
+                <small> x Cambio de Silla</small><br>
+                <button class="btn0">Continuar con Basic</button>
+            </div>
+
+            <div class="box2">
+                <h3>Plus</h3>
+                <p>$450</p>
+                <small> ° Maleta de Mano</small><br>
+                <small> ° Equipaje en Bodega</small><br>
+                <small> x Cambio de Silla</small><br>
+                <button class="btn0">Continuar con Plus</button>
+            </div>
+            <div class="box3">
+                <h3>Premiun</h3>
+                <p>$600</p>
+                <small> ° Maleta de Mano</small><br>
+                <small> ° Equipaje en Bodega</small><br>
+                <small> ° Cambio de Silla</small><br>
+                <button class="btn0">Continuar con Premiun</button>
+            </div>
+        </div>
+        <br>
+        <br>
+        <div class="lulo">
+            <h2>Selecciona tus asientos y extras</h2>
+            <div></div>
+            <div class="mk">
+
+                <div class="form0">
+                    <h3>Mapa de la Avionta</h3>
+                    <div class="form0-datoss">
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #1 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #2 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" checked class="filtro-check"> Asiento #3 <button class="ocup"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #4 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #5 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" checked class="filtro-check"> Asiento #6 <button class="ocup"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #7 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" checked class="filtro-check"> Asiento #8 <button class="pupi"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #9 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" checked class="filtro-check"> Asiento #10 <button class="pupi"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" class="filtro-check"> Asiento #11 <button class="diss"></button></label>
+                        <label class="filtro-opcion2"><input type="checkbox" checked class="filtro-check"> Asiento #12 <button class="pupi"></button></label>
+                    </div>
+                </div>
+                
+                    <div class="dispo">
+                        <h4>Disponible <button class="diss"></button></h4>
+                        <h4>Ocupado <button class="ocup"></button></h4>
+                        <h4>Premium <button class="pupi"></button></h4>
+                    </div>
+
+
+                <div class="codi">
+                    <h3>Tu Seleccion</h3>
+                    <p><strong>Asiento seleccionado</strong></p>
+                    <p><strong>A12(+$30)</strong></p>
+
+                    <hr>
+                    <div class="ext">
+                        <p> Equipaje extra </p>
+                        <p>Metodos (0)</p>
+                    </div>
+                    <div class="ext">
+                        <p>Asiento extra:</p>
+                        <span>$30</span>
+                    </div>
+                    <div class="totalll">
+                        <span><strong>Total: $480</strong></span>
+                    </div>
+                    <button class="btn-paga">Pagar y Reservar</button>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+
+        <div class="vv">
+            <h2>Datos del Pasajero y Pago</h2>
+
+            <div class="content">
+
+                <div class="form">
+                    <h3>Datos Personales</h3>
+                    <div class="form-datoss">
+                        <input type="text" placeholder="Nombre">
+                        <input type="text" placeholder="Apellido">
+                    </div>
+                    <div class="dates">
+                        <input type="text" placeholder="Documento">
+                        <input type="email" placeholder="Email">
+                    </div>
+
+                    <h3>Métodos de Pago</h3>
+                    <button class="pxx"> Tarjeta de Crédito/Débito</button>
+                    <button class="pxx"> PayPal</button>
+                    <button class="pxx"> Transferencia Bancaria</button>
+                </div>
+
+
+                <div class="siuu">
+                    <h3>Resumen del Vuelo</h3>
+                    <p><strong>Vuelo:</strong> BOG - MAD | 15 Nov</p>
+                    <p><strong>Tarifa:</strong> Plus</p>
+                    <p><strong>Asiento:</strong> A12</p>
+                    <hr>
+                    <div class="precio">
+                        <p>Subtotal:</p>
+                        <span>$450</span>
+                    </div>
+                    <div class="precio">
+                        <p>Asiento extra:</p>
+                        <span>$30</span>
+                    </div>
+                    <div class="total">
+                        <p><strong>Total (Impuestos incluidos):</strong></p>
+                        <span><strong>$480</strong></span>
+                    </div>
+                    <button class="btn-reservar">Pagar y Reservar</button>
+                </div>
+            </div>
+        </div>
+
+</body>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
